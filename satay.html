@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #333;
+}
+
+.section {
+  padding: 40px 60px;
+}
+
+.section.light {
+  background-color: #fff4dc;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;
+}
+
+.image {
+  width: 45%;
+  max-width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.text-content {
+  flex: 1;
+  min-width: 250px;
+}
+
+h2 {
+  font-size: 28px;
+  color: #b8471c;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+.back-button {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-button a {
+  display: inline-block;
+  background-color: #b8471c;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-button a:hover {
+  background-color: #a03b14;
+}
+
+.food-item a {
+  text-decoration: none;   /* remove underline */
+  color: inherit;          /* make link text follow normal text color */
+}
+  </style>
+
+  <div class="section">
+    <div class="row">
+      <img src="assest/satay.jpg" alt="Satay" class="image">
+      <div class="text-content">
+        <h2>What is Satay?</h2>
+        <p>
+          Satay is a popular Southeast Asian street food consisting of skewered and grilled meat, typically served
+          with a rich, flavorful peanut sauce. Made from marinated chicken, beef, or lamb, the meat is grilled over
+          an open flame until it's slightly charred and smoky. It’s often accompanied by cucumber, onions, and rice
+          cakes (ketupat).
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section light">
+    <div class="row reverse">
+      <div class="text-content">
+        <h2>Cultural Significance</h2>
+        <p>
+          Satay is a staple in Malaysian and Indonesian cuisine, symbolizing the multicultural blend of flavors
+          in the region. It’s enjoyed during celebrations, night markets, and family meals. Every region adds
+          its own twist to the marinade and sauce — making satay a dish of endless variety and local pride.
+          Watching satay being grilled on the street is an iconic food experience for locals and tourists alike.
+        </p>
+      </div>
+      <img src="assest/satay_intro.jpeg" alt="Serving of Satay" class="image">
+    </div>
+  </div>
+
+  <div class="back-button">
+    <a href="food.html">← Back to Menu</a>
+  </div>
+
+</body>
+</html>

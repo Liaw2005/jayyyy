@@ -1,0 +1,113 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* Wrapper for title + form side by side */
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 50px; /* space between title and form */
+      width: 80%;
+      max-width: 1000px;
+    }
+
+    /* Title section */
+    .page-title {
+      flex: 1;
+      text-align: left;
+    }
+
+    .page-title h1 {
+      font-family: 'Merienda', cursive;
+      font-size: 100px; /* Bigger size for "Join us" */
+      font-weight: bold;
+      color: #008248;
+      margin: 0 0 15px 0;
+    }
+
+    .page-title h2 {
+    font-family: 'Bangers', cursive;
+      font-size: 50px;
+      font-weight: normal;
+      color: #333;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    /* Form section */
+    .login-container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      text-align: center;
+    }
+
+    .login-container h3 {
+      margin-bottom: 25px;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 50px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .btn-primary {
+      background-color: #008248;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .btn-primary:hover {
+      background-color: #006f3c;
+    }
+
+    .btn-secondary {
+      background-color: #e0e0e0;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background-color: #ccc;
+    }
+
+    .forgot-link {
+      display: block;
+      margin: 10px 0;
+      font-size: 14px;
+      color: #0066c0;
+      text-decoration: none;
+    }
+
+    .forgot-link:hover {
+      text-decoration: underline;
+    }

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cendol</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #333;
+}
+
+.section {
+  padding: 40px 60px;
+}
+
+.section.light {
+  background-color: #fff4dc;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;
+}
+
+.image {
+  width: 45%;
+  max-width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.text-content {
+  flex: 1;
+  min-width: 250px;
+}
+
+h2 {
+  font-size: 28px;
+  color: #b8471c;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+.back-button {
+  text-align: center;
+  margin: 40px 0;
+}
+
+.back-button a {
+  display: inline-block;
+  background-color: #b8471c;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.back-button a:hover {
+  background-color: #a03b14;
+}
+
+.food-item a {
+  text-decoration: none;   /* remove underline */
+  color: inherit;          /* make link text follow normal text color */
+}
+  </style>
+
+  <div class="section">
+    <div class="row">
+      <img src="assest/cendol.jpeg" alt="Cendol" class="image">
+      <div class="text-content">
+        <h2>What is Cendol?</h2>
+        <p>
+          Cendol is a popular Malaysian dessert similar to Filipino halo halo.
+          It is a traditional Southeast Asian dessert known for its refreshing and sweet taste, perfect for hot weather.
+          It features green rice flour jelly, creamy coconut milk, and rich palm sugar syrup (gula melaka), often served
+          over shaved ice. Some variations also include red beans, glutinous rice, or sweet corn for added texture and flavor.
+           To produce this delicious bowl of heaven, you need green rice flour noodles, coconut milk, shaved ice and red beans. The green colour comes from the pandan leaves.
+
+You can try some delicious chenduls as we ate our way through Penang.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section light">
+    <div class="row reverse">
+      <div class="text-content">
+        <h2>Cultural Significance</h2>
+        <p>
+          Cendol is more than just a dessert — it's a nostalgic treat deeply rooted in Malaysian, Indonesian, and Singaporean
+          street food culture. Found at roadside stalls and food courts, it brings back memories of childhood and community
+          gatherings. Its distinctive green noodles and the smoky aroma of palm sugar make it a unique culinary symbol
+          of Southeast Asian heritage.
+        </p>
+      </div>
+      <img src="assest/cendol_intro.jpeg" alt="Serving of Cendol" class="image">
+    </div>
+  </div>
+
+  <div class="back-button">
+    <a href="food.html">← Back to Menu</a>
+  </div>
+
+</body>
+</html>

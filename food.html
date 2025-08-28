@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="navbar">
+  <div class="logo">
+    <a href='index.html'>
+    <img src="assest/jalur_gemilang.jpg" alt="Logo">
+  </a>
+    <span style="font-family: 'Pacifico', cursive;">
+      Jay.Kitchen     <i class="fa-solid fa-utensils"></i>
+    </span>
+  
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="food.html">DISCOVER MENU</a>
+    <a href="feedback.html">GIVE YOUR OPINION</a>
+  </div>
+
+</div>
+
+<br><br>
+
+<div class="menu-container">
+  <!-- Filter Sidebar -->
+  <div class="filters">
+    <span style="font-family: 'Pacifico', cursive;">Filter</span><br>
+
+    <div class="filter-group">
+      <button class="filter-btn" data-filter="halal">
+        <i class="fas fa-star-and-crescent halal-icon"></i> Halal
+      </button>
+      <button class="filter-btn" data-filter="non-halal">
+        <i class="fas fa-piggy-bank non-halal-icon"></i> Non-Halal
+      </button>
+    </div>
+
+    <div class="filter-group">
+      <button class="filter-btn" data-filter="vegetarian">
+        <i class="fas fa-leaf veg-icon"></i> Vegetarian
+      </button>
+      <button class="filter-btn" data-filter="non-vegetarian">
+        <i class="fas fa-drumstick-bite non-veg-icon"></i> Non-Vegetarian
+      </button>
+    </div>
+
+    <div class="filter-group">
+      <button class="filter-btn" data-filter="spicy">
+        <i class="fas fa-pepper-hot spicy-icon"></i> Spicy
+      </button>
+      <button class="filter-btn" data-filter="non-spicy">
+        <i class="fas fa-tint non-spicy-icon"></i> Non-Spicy
+      </button>
+    </div>
+  </div>
+
+  <!-- Food Items -->
+  <div class="food-grid">
+    <div class="food-item halal non-vegetarian spicy">
+      <a href="nasi_lemak.html">
+        <img src="assest/nasi_lemak.jpg" alt="Nasi Lemak">
+        <h3>Nasi Lemak</h3>
+        <p>Spicy coconut rice with sambal.</p>
+      </a>
+    </div>
+
+    <div class="food-item halal non-spicy vegetarian">
+      <a href="teh.html">
+        <img src="assest/teh_tarik.jpeg" alt="Teh Tarik">
+        <h3>Teh Tarik</h3>
+        <p>Sweet pulled milk tea.</p>
+      </a>
+    </div>
+
+    <div class="food-item halal non-spicy vegetarian">
+      <a href="cendol.html">
+        <img src="assest/cendol.jpeg" alt="Cendol">
+        <h3>Cendol</h3>
+        <p>Coconut dessert with gula melaka.</p>
+      </a>
+    </div>
+
+    <div class="food-item non-halal spicy non-vegetarian">
+      <a href="bak_kut_teh.html">
+        <img src="assest/bakkutteh.jpg" alt="Bak Kut Teh">
+        <h3>Bak Kut Teh</h3>
+        <p>Pork rib herbal soup (non-halal).</p>
+      </a>
+    </div>
+
+    <div class="food-item halal spicy non-vegetarian">
+      <a href="satay.html">
+        <img src="assest/satay.jpg" alt="Satay">
+        <h3>Satay</h3>
+        <p>Grilled meat skewers with peanut sauce.</p>
+      </a>
+    </div>
+
+    <div class="food-item halal spicy">
+      <a href="roti_canai.html">
+        <img src="assest/roti_canai.jpg" alt="Roti Canai">
+        <h3>Roti Canai</h3>
+        <p>Flaky flatbread served with dhal.</p>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

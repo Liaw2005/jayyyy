@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Give Your Opinion</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="feedback.css">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="opinion-box">
+  <!-- Home Button -->
+  <button class="home-btn" onclick="window.location.href='index.html'">
+    <i class="fa-solid fa-house"></i>
+  </button>
+  <br><br>
+  
+  <div class="login-container">
+    <span class="login-heading" style="font-family: 'Press Start 2P', cursive; font-size: 22px;">Write Your Opinion</span>
+    <br><br>
+  <form id="opinionForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    
+    <!-- Country selection -->
+    <select id="country" required>
+      <option value="" disabled selected>Select Your Country</option>
+      <option value="Malaysia">Malaysia</option>
+      <option value="Singapore">Singapore</option>
+      <option value="Indonesia">Indonesia</option>
+      <option value="Thailand">Thailand</option>
+      <option value="Philippines">Philippines</option>
+      <option value="Vietnam">Vietnam</option>
+      <option value="China">China</option>
+      <option value="India">India</option>
+      <option value="Other">Other</option>
+    </select>
+    
+    <textarea id="message" placeholder="Write your opinion here..." required></textarea>
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+  <p id="opinionStatus"></p>
+</div>
+
+<script>
+document.getElementById("opinionForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let name = document.getElementById("name").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let country = document.getElementById("country").value;
+  let message = document.getElementById("message").value.trim();
+
+  if(name && email && country && message){
+    // Create an opinion object
+    let opinion = {
+      name: name,
+      email: email,
+      country: country,
+      message: message,
+      date: new Date().toLocaleString()
+    };
+
+    // Get existing opinions from localStorage or empty array
+    let opinions = JSON.parse(localStorage.getItem("opinions")) || [];
+
+    // Add new opinion
+    opinions.push(opinion);
+
+    // Save back to localStorage
+    localStorage.setItem("opinions", JSON.stringify(opinions));
+
+    document.getElementById("opinionStatus").innerText = "✅ Thank you for your opinion, " + name + " from " + country + "!";
+    document.getElementById("opinionForm").reset();
+  } else {
+    document.getElementById("opinionStatus").innerText = "❌ Please fill in all fields.";
+  }
+});
+</script>
+
+</body>
+</html>
